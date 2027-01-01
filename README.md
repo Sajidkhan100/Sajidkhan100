@@ -6,7 +6,7 @@
 
 I'm pursuing a BS in Artificial Intelligence at Shifa Tameer-e-Millat University, Islamabad, Pakistan. I'm focused on building reliable, evidence-grounded intelligent software and growing toward AI engineering and research opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/sajid-khan-a179ab368/) · [GitHub](https://github.com/Sajidkhan100)
+[Portfolio website](https://sajid-khan-ai-portfolio.sajid-khan-7640.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/sajid-khan-a179ab368/) · [GitHub](https://github.com/Sajidkhan100)
 
 ## Selected AI engineering projects
 
