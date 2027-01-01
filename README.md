@@ -26,28 +26,29 @@ All three projects have reproducible local setup, Docker support, documented lim
 
 ## Credentials & continuous learning
 
-### IBM / Coursera programme completions (December 2026)
+### Professional certificate and specialization completions (December 2026)
 
-- IBM RAG and Agentic AI — Professional Certificate programme
-- Building AI Agents and Agentic Workflows — Specialization
+- [IBM RAG and Agentic AI](https://coursera.org/verify/professional-cert/9W71F8P9SN18) — Professional Certificate (IBM)
+- [Building AI Agents and Agentic Workflows](https://coursera.org/verify/specialization/75K9J4DK90EC) — Specialization (IBM)
+- [Generative AI Development with Hugging Face](https://coursera.org/verify/specialization/JSXYF692E34F) — Specialization (Hugging Face)
 
 ### Coursera course certificates (2026)
 
 | Issuer | Certificate |
 | --- | --- |
-| IBM | Develop Generative AI Applications: Get Started |
-| IBM | Build RAG Applications: Get Started |
+| IBM | [Develop Generative AI Applications: Get Started](https://coursera.org/verify/3SNISLSLAMFL) |
+| IBM | [Build RAG Applications: Get Started](https://coursera.org/verify/BCRKRJT6QATX) |
 | IBM | [Vector Databases for RAG: An Introduction](https://coursera.org/share/3937c76ed93a3b5ecf48ed6c4b0e240b) |
-| IBM | Advanced RAG with Vector Databases and Retrievers |
-| IBM | Build Multimodal Generative AI Applications |
-| IBM | Fundamentals of Building AI Agents |
-| IBM | Agentic AI with LangChain and LangGraph |
-| IBM | Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI |
-| IBM | Build AI Agents using MCP |
+| IBM | [Advanced RAG with Vector Databases and Retrievers](https://coursera.org/verify/RAIOU79RLP90) |
+| IBM | [Build Multimodal Generative AI Applications](https://coursera.org/verify/FAGY3E5FFLRF) |
+| IBM | [Fundamentals of Building AI Agents](https://coursera.org/verify/9B3BEUV4E9I2) |
+| IBM | [Agentic AI with LangChain and LangGraph](https://coursera.org/verify/WEFHQCU8JQ5U) |
+| IBM | [Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI](https://coursera.org/verify/1TJR4DKUHB99) |
+| IBM | [Build AI Agents using MCP](https://coursera.org/verify/OHWYU1AM1NE6) |
 | IBM | RAG and Agentic AI Capstone Project |
 | IBM | Introduction to Cloud Computing |
-| DeepLearning.AI / AWS | Generative AI with Large Language Models |
-| Hugging Face | Building AI Apps with Hugging Face Spaces and Gradio |
+| DeepLearning.AI / AWS | [Generative AI with Large Language Models](https://coursera.org/verify/45J0L87VU537) |
+| Hugging Face | [Building AI Apps with Hugging Face Spaces and Gradio](https://coursera.org/verify/2POOVKTO0MKG) |
 | Hugging Face | Getting Started with Hugging Face Transformers |
 | Hugging Face | Introduction to Multimodal AI with Hugging Face |
 | University of California, Irvine | IELTS Listening and Speaking Sections Skills Mastery (preparation course, not an IELTS test score) |
