@@ -18,11 +18,46 @@ I'm pursuing a BS in Artificial Intelligence at Shifa Tameer-e-Millat University
 
 All three projects have reproducible local setup, Docker support, documented limitations and passing CI. Results refer to the specific published evaluations, not general model accuracy or production impact. Projects were developed with AI assistance.
 
-## Technical interests
+## Technical skills & interests
 
-- **Generative & Agentic AI:** Retrieval-Augmented Generation (RAG), tool use, evidence grounding, agent reliability, evaluation.
+- **Generative & Agentic AI:** Retrieval-Augmented Generation (RAG), tool calling, evidence grounding, agent reliability and evaluation; coursework in LangChain, LangGraph, CrewAI, AutoGen (AG2), BeeAI, Model Context Protocol (MCP), vector databases, embeddings, prompt engineering, LLMs, multimodal AI, Hugging Face Transformers, Spaces and Gradio.
 - **Applied AI & ML:** Python, natural language processing (NLP), supervised learning, forecasting, model selection, baseline comparisons and error analysis.
-- **Software engineering:** APIs, web interfaces, Docker, automated testing, reproducible CI/CD pipelines.
+- **Software engineering:** Python, FastAPI, browser interfaces, Docker, automated testing, Git/GitHub, reproducible CI/CD pipelines; introductory cloud computing coursework.
+
+## Credentials & continuous learning
+
+### IBM / Coursera programme completions (December 2026)
+
+- IBM RAG and Agentic AI — Professional Certificate programme
+- Building AI Agents and Agentic Workflows — Specialization
+
+### Coursera course certificates (2026)
+
+| Issuer | Certificate |
+| --- | --- |
+| IBM | Develop Generative AI Applications: Get Started |
+| IBM | Build RAG Applications: Get Started |
+| IBM | [Vector Databases for RAG: An Introduction](https://coursera.org/share/3937c76ed93a3b5ecf48ed6c4b0e240b) |
+| IBM | Advanced RAG with Vector Databases and Retrievers |
+| IBM | Build Multimodal Generative AI Applications |
+| IBM | Fundamentals of Building AI Agents |
+| IBM | Agentic AI with LangChain and LangGraph |
+| IBM | Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI |
+| IBM | Build AI Agents using MCP |
+| IBM | RAG and Agentic AI Capstone Project |
+| IBM | Introduction to Cloud Computing |
+| DeepLearning.AI / AWS | Generative AI with Large Language Models |
+| Hugging Face | Building AI Apps with Hugging Face Spaces and Gradio |
+| Hugging Face | Getting Started with Hugging Face Transformers |
+| Hugging Face | Introduction to Multimodal AI with Hugging Face |
+| University of California, Irvine | IELTS Listening and Speaking Sections Skills Mastery (preparation course, not an IELTS test score) |
+
+Course and programme completion notices verified; public credential verification is linked where available. IBM/Credly badge eligibility was confirmed for the IBM courses and programmes; individual claimed Credly badge URLs are not yet verified.
+
+### Earned community badges
+
+- Kaggle: Python Coder, Notebook Modeler, Model Creator, Dataset Creator, and 1 Year on Kaggle.
+- GitHub: Pull Shark achievement.
 
 ## Current focus
 
