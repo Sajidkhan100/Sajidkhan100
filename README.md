@@ -12,11 +12,17 @@ I'm pursuing a BS in Artificial Intelligence at Shifa Tameer-e-Millat University
 
 | Project | Real-world problem and approach | Measured evaluation | Evidence |
 | --- | --- | --- | --- |
+| [ReceiptBound](https://github.com/Sajidkhan100/receiptbound) | Read-only symbolic batch-effect cardinality audit using possible count vectors and recorded readbacks. | 492 exact-count accepts, 0 observed non-exact accepts on 912 held-out simulated runs; agent claims accepted 79 non-exact. | [Setup](https://github.com/Sajidkhan100/receiptbound#quick-start-python-312-no-dependencies) · [CI](https://github.com/Sajidkhan100/receiptbound/actions/runs/53136641799) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544737385905983488) |
 | [RuntimeFork QA](https://github.com/Sajidkhan100/runtimefork-qa) | Version-aware retrieval from official Python documentation; clarification when release applicability changes. | 97.44% on 156 held-out diagnostic cases vs. 89.74% version/latest fallback. | [Setup](https://github.com/Sajidkhan100/runtimefork-qa#quick-start) · [CI](https://github.com/Sajidkhan100/runtimefork-qa/actions/runs/53086979803) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544616709798649856) |
 | [BusPulse](https://github.com/Sajidkhan100/buspulse) | Forecasting NYC bus wait-assessment performance with public MTA data; ranking routes for human review. | MAE 2.6966 vs. 3.1460 persistence baseline (14.3% lower). | [Setup](https://github.com/Sajidkhan100/buspulse#run-locally) · [CI](https://github.com/Sajidkhan100/buspulse/actions/runs/53029861815) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544503276566867970) |
 | [OriginLens](https://github.com/Sajidkhan100/originlens) | Explainable NLP triage of software issue origins using annotated public reports. | Macro F1 0.3832 vs. 0.2561 majority baseline; overall accuracy lower than baseline. | [Setup](https://github.com/Sajidkhan100/originlens#quick-start) · [CI](https://github.com/Sajidkhan100/originlens/actions/runs/53030041720) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544503296988971008) |
 
-All three projects have reproducible local setup, Docker support, documented limitations and passing CI. Results refer to the specific published evaluations, not general model accuracy or production impact. Projects were developed with AI assistance.
+All four research projects have reproducible local setup, Docker support, documented limitations and passing CI. Results refer to the specific published evaluations, not general model accuracy or production impact. Projects were developed with AI assistance.
+
+### Earlier academic projects
+
+- [AI Debate Court](https://github.com/Sajidkhan100/AI-Debator) — team LangGraph debate workflow; 29 offline tests passed. [LinkedIn recap](https://www.linkedin.com/feed/update/urn:li:share:7544720750960648192).
+- [AgroScan](https://github.com/Sajidkhan100/PlantDiseasePredictionProject) — academic CNN plant leaf classifier, 38 documented healthy/disease classes; independent inference/evaluation not verified.
 
 ## Technical skills & interests
 
